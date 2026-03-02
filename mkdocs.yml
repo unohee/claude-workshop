@@ -1,0 +1,97 @@
+site_name: Claude Code Workshop
+site_url: https://unohee.github.io/claude-workshop
+site_description: Claude Code CLI를 활용한 AI-Assisted Development 워크샵
+site_author: unohee
+repo_url: https://github.com/unohee/claude-workshop
+repo_name: unohee/claude-workshop
+
+theme:
+  name: material
+  language: ko
+  font:
+    text: Noto Sans KR
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: 다크 모드로 전환
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: 라이트 모드로 전환
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.code.annotate
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - tables
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+plugins:
+  - search:
+      lang: ko
+  - minify:
+      minify_html: true
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/unohee/claude-workshop
+
+nav:
+  - 홈: index.md
+  - 커리큘럼:
+      - 0강 — Claude Code 소개: sessions/00-introduction.md
+      - 1강 — 환경 세팅 & 안전장치: sessions/01-environment-setup.md
+      - 2강 — CLAUDE.md 작성: sessions/02-claude-md.md
+      - 3강 — Hook 설정: sessions/03-hooks.md
+      - 4강 — Custom Skills: sessions/04-custom-skills.md
+      - 5강 — MCP 서버 연동: sessions/05-mcp-servers.md
+      - 6강 — 종합 실습 & 고급 패턴: sessions/06-advanced-patterns.md
+  - 예제 코드:
+      - 예제 목차: examples/index.md
+      - CLAUDE.md:
+          - 최소 설정: examples/claude-md/minimal.md
+          - 표준 설정: examples/claude-md/standard.md
+      - Hook 스크립트:
+          - timestamp.sh: examples/hooks/timestamp.md
+          - safety-guard.sh: examples/hooks/safety-guard.md
+      - Custom Skill:
+          - commit: examples/skills/commit.md
+          - status: examples/skills/status.md
+      - MCP 설정:
+          - settings-example.json: examples/mcp/settings-example.md

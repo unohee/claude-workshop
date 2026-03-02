@@ -1,0 +1,24 @@
+/* Noto Sans KR 보조 로딩 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap');
+
+/* 본문 줄간격 조정 (한국어 가독성) */
+.md-typeset {
+  line-height: 1.8;
+}
+
+/* 테이블 가독성 강화 */
+.md-typeset table:not([class]) th {
+  min-width: 4rem;
+  white-space: nowrap;
+}
+
+/* 코드 블록 내 한국어 주석 가독성 */
+.md-typeset code,
+.md-typeset pre code {
+  font-size: 0.82rem;
+}
+
+/* 체크박스 스타일 (실습 체크리스트용) */
+.md-typeset .task-list-item input[type="checkbox"] {
+  margin-right: 0.5rem;
+}

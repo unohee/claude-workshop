@@ -16,13 +16,13 @@
 
 | 강 | 제목 | 핵심 내용 | 시간 |
 |----|------|-----------|------|
-| **0강** | [Claude Code 소개](sessions/00-introduction.md) | 데모, 핵심 개념, 첫 실행 | 1h |
-| **1강** | [환경 세팅 & 안전장치](sessions/01-environment-setup.md) | WSL2/macOS, safe-rm, 권한 관리 | 1.5~2h |
-| **2강** | [CLAUDE.md 작성](sessions/02-claude-md.md) | Global/Project 설정, 실전 작성 | 1.5~2h |
-| **3강** | [Hook 설정](sessions/03-hooks.md) | PreToolUse, PostToolUse, 자동화 | 1.5~2h |
-| **4강** | [Custom Skills](sessions/04-custom-skills.md) | Slash Command, 프롬프트 템플릿 | 1.5~2h |
-| **5강** | [MCP 서버 연동](sessions/05-mcp-servers.md) | 외부 도구 연결, Playwright 등 | 1.5~2h |
-| **6강** | [종합 실습 & 고급 패턴](sessions/06-advanced-patterns.md) | 전체 통합, 에이전트 패턴, 나만의 워크플로 | 2h |
+| **0강** | [Claude Code 소개](docs/sessions/00-introduction.md) | 데모, 핵심 개념, 첫 실행 | 1h |
+| **1강** | [환경 세팅 & 안전장치](docs/sessions/01-environment-setup.md) | WSL2/macOS, safe-rm, 권한 관리 | 1.5~2h |
+| **2강** | [CLAUDE.md 작성](docs/sessions/02-claude-md.md) | Global/Project 설정, 실전 작성 | 1.5~2h |
+| **3강** | [Hook 설정](docs/sessions/03-hooks.md) | PreToolUse, PostToolUse, 자동화 | 1.5~2h |
+| **4강** | [Custom Skills](docs/sessions/04-custom-skills.md) | Slash Command, 프롬프트 템플릿 | 1.5~2h |
+| **5강** | [MCP 서버 연동](docs/sessions/05-mcp-servers.md) | 외부 도구 연결, Playwright 등 | 1.5~2h |
+| **6강** | [종합 실습 & 고급 패턴](docs/sessions/06-advanced-patterns.md) | 전체 통합, 에이전트 패턴, 나만의 워크플로 | 2h |
 
 ## 커리큘럼 설계 원칙
 
@@ -47,20 +47,17 @@
 ```
 claude-workshop/
 ├── README.md                  # 이 파일
-├── sessions/
-│   ├── 00-introduction.md     # 0강: Claude Code 소개
-│   ├── 01-environment-setup.md # 1강: 환경 세팅 & 안전장치
-│   ├── 02-claude-md.md        # 2강: CLAUDE.md 작성
-│   ├── 03-hooks.md            # 3강: Hook 설정
-│   ├── 04-custom-skills.md    # 4강: Custom Skills
-│   ├── 05-mcp-servers.md      # 5강: MCP 서버 연동
-│   └── 06-advanced-patterns.md # 6강: 종합 실습 & 고급 패턴
-└── assets/
-    └── examples/              # 예제 설정 파일들
-        ├── claude-md/         # CLAUDE.md 예제
-        ├── hooks/             # Hook 스크립트 예제
-        ├── skills/            # Custom Skill 예제
-        └── mcp/               # MCP 설정 예제
+├── mkdocs.yml                 # MkDocs 설정
+├── docs/
+│   ├── index.md               # 사이트 홈
+│   ├── sessions/              # 강의 세션 (0~6강)
+│   ├── examples/              # 예제 설정 파일들
+│   │   ├── claude-md/         # CLAUDE.md 예제
+│   │   ├── hooks/             # Hook 스크립트 예제
+│   │   ├── skills/            # Custom Skill 예제
+│   │   └── mcp/               # MCP 설정 예제
+│   └── assets/stylesheets/    # 사이트 스타일
+└── .github/workflows/         # GitHub Pages 배포
 ```
 
 ## 라이선스
